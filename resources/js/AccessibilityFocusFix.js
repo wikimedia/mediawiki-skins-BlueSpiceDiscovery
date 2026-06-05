@@ -58,6 +58,10 @@
 		const srcElement = e.target;
 		// check sidebar toggle btns and set focus to first element in sidebars
 		if ( $( srcElement ).attr( 'id' ) === 'sb-pri-tgl-btn' || $( srcElement ).attr( 'id' ) === 'sb-sec-tgl-btn' ) {
+			if ( $( 'body' ).attr( 'data-skip-link-header-active' ) === 'true' ) {
+				$( 'body' ).removeAttr( 'data-skip-link-header-active' );
+				return false;
+			}
 			if ( $( srcElement ).attr( 'aria-expanded' ) === 'false' ) {
 				if ( $( srcElement ).attr( 'id' ) === 'sb-sec-tgl-btn' ) {
 					const $focusMainLink = getFirstMainLink();
