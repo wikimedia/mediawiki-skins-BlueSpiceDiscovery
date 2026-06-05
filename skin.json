@@ -138,7 +138,7 @@
 						"msg": "bs-discovery-skip-to-sidebar-secondary-text"
 					},
 					"main": {
-						"id": "main",
+						"id": "content",
 						"msg": "bs-discovery-skip-to-main-text"
 					}
 				}
