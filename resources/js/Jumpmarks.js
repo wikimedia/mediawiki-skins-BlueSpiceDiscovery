@@ -18,14 +18,30 @@
 		}
 
 		$( d ).on( 'click',
-			'nav.skip-links a, #mw-content-text a:not( [id] ):not( [class] ),#mw-content-text map area',
+			'nav.skip-links a',
+			function ( event ) {
+				handleSkipLinkActivation( event, this );
+			}
+		);
+
+		$( d ).on( 'keyup',
+			'nav.skip-links a',
+			function ( event ) {
+				if ( event.keyCode === 13 ) {
+					handleSkipLinkActivation( event, this );
+				}
+			}
+		);
+
+		$( d ).on( 'click',
+			'#mw-content-text a:not( [id] ):not( [class] ),#mw-content-text map area',
 			function ( event ) {
 				userInputScroll( event, this, offset );
 			}
 		);
 
 		$( d ).on( 'keyup',
-			'nav.skip-links a, #mw-content-text a:not( [id] ):not( [class] ),#mw-content-text map area',
+			'#mw-content-text a:not( [id] ):not( [class] ),#mw-content-text map area',
 			function ( event ) {
 				if ( event.keyCode === 13 ) {
 					userInputScroll( event, this, offset );
@@ -34,6 +50,52 @@
 		);
 
 	} );
+
+	function handleSkipLinkActivation( event, element ) {
+		event.preventDefault();
+
+		if ( element.hash === '' ) {
+			return;
+		}
+
+		const targetId = element.hash.replace( '#', '' );
+		const targetEl = getJumpmarkEl( element.hash );
+		if ( !targetEl ) {
+			return;
+		}
+
+		if ( $( 'body' ).hasClass( 'fs-mode-enabled' ) ) {
+			if ( targetId === 'sb-pri-cnt' || targetId === 'sb-sec-cnt' ) {
+				openSidebarInFullscreen( targetId );
+			}
+		}
+
+		if ( targetId === 'sb-pri-cnt' || targetId === 'sb-sec-cnt' ) {
+			const $sidebarCnt = $( '#' + targetId );
+			if ( !$sidebarCnt.hasClass( 'show' ) ) {
+				const $toggleBtn = $( '.sb-toggle[aria-controls=' + targetId + ']' );
+				if ( $toggleBtn.length ) {
+					$toggleBtn.first().trigger( 'click' );
+				}
+			}
+		}
+
+		if ( targetId === 'nb-pri' ) {
+			$( 'body' ).attr( 'data-skip-link-header-active', 'true' );
+		}
+
+		$( targetEl ).trigger( 'focus' );
+	}
+
+	function openSidebarInFullscreen( sidebarId ) {
+		const $sidebarCnt = $( '#' + sidebarId );
+		if ( !$sidebarCnt.hasClass( 'show' ) ) {
+			$sidebarCnt.removeClass( 'collapse' );
+			$sidebarCnt.addClass( 'show' );
+			const $toggleBtns = $( '.sb-toggle[aria-controls=' + sidebarId + ']' );
+			$toggleBtns.attr( 'aria-expanded', 'true' );
+		}
+	}
 
 	function userInputScroll( event, element, offset ) {
 		const localUrl = element.pathname + element.search;
