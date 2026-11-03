@@ -11,6 +11,7 @@
 		]
 	},
 	"bs-discovery-name": "{{name}}",
+	"bs-discovery-breadcrumb-client-error": "Error shown when a breadcrumb provider's client module fails to load or initialize.",
 	"bs-discovery-desc": "BlueSpice skin",
 	"bs-discovery-skip-to-navbar-primary-text": "Text for skip link item navbar-primary",
 	"bs-discovery-skip-to-sidebar-primary-text": "Text for skip link item sidebar-primary",

@@ -3,7 +3,9 @@
 namespace BlueSpice\Discovery\Renderer;
 
 use BlueSpice\Discovery\BreadcrumbDataProvider;
+use MediaWiki\Context\IContextSource;
 use MediaWiki\Context\RequestContext;
+use MediaWiki\HookContainer\HookContainer;
 use MediaWiki\Language\MessageLocalizer;
 use MediaWiki\Language\RawMessage;
 use MediaWiki\SpecialPage\SpecialPageFactory;
@@ -53,6 +55,12 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 	/** @var StyleAttributeSanitizer */
 	private $styleSanitizer = null;
 
+	/** @var HookContainer */
+	private $hookContainer;
+
+	/** @var IContextSource */
+	private $context;
+
 	/**
 	 * @param Title $title
 	 * @param User $user
@@ -61,9 +69,12 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 	 * @param NamespaceInfo $namespaceInfo
 	 * @param BreadcrumbDataProviderFactory $breadcrumbProviderFactory
 	 * @param StyleAttributeSanitizer $styleSanitizer
+	 * @param HookContainer $hookContainer
+	 * @param IContextSource $context Passed to BlueSpiceDiscoveryBreadcrumbData handlers
 	 */
 	public function __construct( $title, $user, $messageLocalizer, $specialPageFactory,
-		$namespaceInfo, $breadcrumbProviderFactory, StyleAttributeSanitizer $styleSanitizer ) {
+		$namespaceInfo, $breadcrumbProviderFactory, StyleAttributeSanitizer $styleSanitizer,
+		HookContainer $hookContainer, IContextSource $context ) {
 		parent::__construct();
 
 		$this->title = $title;
@@ -75,6 +86,8 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 		$this->breadcrumbProvider = $breadcrumbProviderFactory->getProviderForTitle( $title, $user );
 		$this->rootProvider = $breadcrumbProviderFactory->getRootProviderForTitle( $title );
 		$this->styleSanitizer = $styleSanitizer;
+		$this->hookContainer = $hookContainer;
+		$this->context = $context;
 	}
 
 	/**
@@ -82,12 +95,16 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 	 */
 	public function getParams(): array {
 		$this->relevantTitle = $this->breadcrumbProvider->getRelevantTitle( $this->title );
-		$this->buildRootNode();
-
+		$rootNodes = $this->rootProvider->getNodes( $this->relevantTitle );
 		$nodes = $this->breadcrumbProvider->getNodes( $this->relevantTitle );
-		$this->buildNodes( $nodes );
 		$labels = $this->breadcrumbProvider->getLabels( $this->title );
 
+		$this->hookContainer->run(
+			'BlueSpiceDiscoveryBreadcrumbData',
+			[ $this->title, $this->relevantTitle, &$rootNodes, &$nodes, &$labels, $this->context ]
+		);
+		$this->buildRootNode( $rootNodes );
+		$this->buildNodes( $nodes );
 		$this->options['labels'] = $labels;
 
 		return $this->options;
@@ -95,15 +112,16 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 
 	/**
 	 * @return void
+	 * @param array $rootNodes Filtered root data, sanitized before rendering
 	 */
-	private function buildRootNode() {
-		$rootNodes = $this->rootProvider->getNodes( $this->relevantTitle );
-		foreach ( $rootNodes as $node ) {
+	private function buildRootNode( array $rootNodes ) {
+		foreach ( $rootNodes as &$node ) {
 			if ( !isset( $node['style'] ) ) {
 				continue;
 			}
 			$node['style'] = $this->styleSanitizer->sanitizeString( $node['style'] );
 		}
+		unset( $node );
 		$this->options['rootNode'] = $rootNodes;
 	}
 
@@ -115,6 +133,15 @@ class DefaultBreadCrumbRenderer extends TemplateRendererBase {
 		$nodes = [];
 
 		foreach ( $nodesData as $node ) {
+			if ( isset( $node['clientModule'] ) ) {
+				$nodes[] = [
+					'client' => true,
+					'client-module' => $node['clientModule'],
+					'client-context' => json_encode( $node['clientContext'], JSON_THROW_ON_ERROR ),
+					'client-status' => $node['nodeText']
+				];
+				continue;
+			}
 			// nodeText comes without namespace prefix from the data provider
 			$nodeHTML = [
 				'id' => md5( 'breadcrumb-nav-subpages-' . $node['id'] ),

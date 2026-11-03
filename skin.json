@@ -564,6 +564,7 @@
 			],
 			"messages": [
 				"bs-discovery-breadcrumb-label-action-edit",
+				"bs-discovery-breadcrumb-client-error",
 				"bs-discovery-breadcrumb-nav-subpages-filter-placeholder",
 				"bs-discovery-breadcrumb-nav-subpages-filter-aria-label",
 				"bs-discovery-breadcrumb-nav-subpages-sort-asc-title",

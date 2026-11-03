@@ -5,6 +5,7 @@
 		]
 	},
 	"bs-discovery-name": "BlueSpice Discovery",
+	"bs-discovery-breadcrumb-client-error": "Breadcrumbs could not be loaded. Reload the page to try again.",
 	"bs-discovery-desc": "BlueSpice skin",
 	"bs-discovery-skip-to-navbar-primary-text": "Skip to header bar",
 	"bs-discovery-skip-to-sidebar-primary-text": "Skip to main navigation",

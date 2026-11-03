@@ -1,6 +1,17 @@
 ( function ( d, $, mw ) {
 
 	$( ( e ) => { // eslint-disable-line no-unused-vars
+		$( '[data-breadcrumb-module]' ).each( function () {
+			const $host = $( this );
+			const module = $host.attr( 'data-breadcrumb-module' );
+			mw.loader.using( module ).then( () => {
+				const context = JSON.parse( $host.attr( 'data-breadcrumb-context' ) );
+				mw.loader.require( module )( $host, context );
+			} ).catch( ( error ) => {
+				mw.log.error( error );
+				$host.text( mw.msg( 'bs-discovery-breadcrumb-client-error' ) );
+			} );
+		} );
 		const EDIT_LABEL_CLASS = 'breadcrumb-label-action-edit';
 		const SELF_LINK_ATTR = 'data-breadcrumb-self-link-converted';
 
@@ -11,6 +22,9 @@
 		};
 
 		const getLeafNodeElement = () => {
+			if ( $( '#breadcrumbs [data-breadcrumb-module]' ).length ) {
+				return null;
+			}
 			const $leafItem = $( '#breadcrumbs .breadcrumb-item' ).not( '.root-node' ).last();
 			if ( !$leafItem.length ) {
 				return null;

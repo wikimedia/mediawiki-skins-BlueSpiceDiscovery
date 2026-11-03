@@ -29,7 +29,8 @@ class Breadcrumb implements MWStakeCommonUIRegisterSkinSlotComponents {
 							->getService( 'BlueSpiceDiscoveryBreadcrumbDataProviderFactory' );
 						$styleSanitizer = StyleAttributeSanitizer::newDefault();
 						return new DefaultBreadcrumbNav( $title, $user, $messageLocalizer, $specialPageFactory,
-							$namespaceInfo, $breadcrumbFactory, $styleSanitizer );
+							$namespaceInfo, $breadcrumbFactory, $styleSanitizer,
+							MediaWikiServices::getInstance()->getHookContainer(), $context );
 					}
 				]
 			]
