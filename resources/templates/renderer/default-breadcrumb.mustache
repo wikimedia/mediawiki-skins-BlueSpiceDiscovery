@@ -7,6 +7,10 @@
 		{{/rootNode}}
 
 		{{#nodes}}
+		{{#client}}
+		<li class="breadcrumb-item" data-breadcrumb-module="{{client-module}}" data-breadcrumb-context="{{client-context}}" role="status">{{client-status}}</li>
+		{{/client}}
+		{{^client}}
 		<li class="breadcrumb-item{{#nodes-class}} {{.}}{{/nodes-class}}" {{#aria-current}}aria-current="{{.}}"{{/aria-current}}>
 			<{{tag}} {{#id}}id="{{.}}"{{/id}} {{#button-classes}}class="{{.}}"{{/button-classes}} title="{{button-title}}" {{#btn-data}}{{{.}}}{{/btn-data}}{{#button-aria-label}} aria-label="{{.}}"{{/button-aria-label}}{{#btn-disabled}} disabled{{/btn-disabled}} {{#button-href}}href="{{{.}}}"{{/button-href}}>
 			{{{button-text}}}
@@ -19,6 +23,7 @@
 			</div>
 			{{/hasItems}}
 		</li>
+		{{/client}}
 		{{/nodes}}
 	</ul>
 	<ul class="breadcrumb-labels breadcrumb">

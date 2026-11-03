@@ -4,6 +4,7 @@ namespace BlueSpice\Discovery\Tests\Renderer;
 
 use BlueSpice\Discovery\BreadcrumbDataProviderFactory;
 use BlueSpice\Discovery\Renderer\DefaultBreadCrumbRenderer;
+use MediaWiki\Context\RequestContext;
 use MediaWiki\Language\MessageLocalizer;
 use MediaWiki\MainConfigNames;
 use MediaWiki\MediaWikiServices;
@@ -67,7 +68,8 @@ class DefaultBreadCrumbRendererTest extends MediaWikiIntegrationTestCase {
 
 		$renderer = new DefaultBreadCrumbRenderer( $title, $mockUser,
 			$mockMessageLocalizer, $specialPageFactory, $namespaceInfo,
-			$breadcrumbFactory, StyleAttributeSanitizer::newDefault() );
+			$breadcrumbFactory, StyleAttributeSanitizer::newDefault(),
+			$this->getServiceContainer()->getHookContainer(), RequestContext::getMain() );
 
 		$params = $renderer->getParams();
 

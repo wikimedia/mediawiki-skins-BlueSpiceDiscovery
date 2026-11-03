@@ -5,6 +5,7 @@ namespace BlueSpice\Discovery\Component;
 use BlueSpice\Discovery\BreadcrumbDataProviderFactory;
 use BlueSpice\Discovery\Renderer\DefaultBreadCrumbRenderer;
 use MediaWiki\Context\IContextSource;
+use MediaWiki\HookContainer\HookContainer;
 use MediaWiki\Language\MessageLocalizer;
 use MediaWiki\SpecialPage\SpecialPage;
 use MediaWiki\Title\NamespaceInfo;
@@ -51,16 +52,29 @@ class DefaultBreadcrumbNav extends Literal {
 	private $styleSanitizer = null;
 
 	/**
+	 * @var HookContainer
+	 */
+	private $hookContainer;
+
+	/**
+	 * @var IContextSource
+	 */
+	private $context;
+
+	/**
 	 * @param Title $title
 	 * @param User $user
 	 * @param MessageLocalizer $messageLocalizer
 	 * @param SpecialPageFactory $specialPageFactory
 	 * @param NamespaceInfo $namespaceInfo
 	 * @param BreadcrumbDataProviderFactory $breadcrumbFactory
-	 * @param StyleAttributeSanitier $styleSanitizer
+	 * @param StyleAttributeSanitizer $styleSanitizer
+	 * @param HookContainer $hookContainer
+	 * @param IContextSource $context
 	 */
 	public function __construct( $title, $user, $messageLocalizer, $specialPageFactory,
-		$namespaceInfo, $breadcrumbFactory, StyleAttributeSanitizer $styleSanitizer ) {
+		$namespaceInfo, $breadcrumbFactory, StyleAttributeSanitizer $styleSanitizer,
+		HookContainer $hookContainer, IContextSource $context ) {
 		$this->title = $title;
 		$this->user = $user;
 		$this->messageLocalizer = $messageLocalizer;
@@ -68,6 +82,8 @@ class DefaultBreadcrumbNav extends Literal {
 		$this->namespaceInfo = $namespaceInfo;
 		$this->breadcrumbFactory = $breadcrumbFactory;
 		$this->styleSanitizer = $styleSanitizer;
+		$this->hookContainer = $hookContainer;
+		$this->context = $context;
 	}
 
 	/**
@@ -81,7 +97,8 @@ class DefaultBreadcrumbNav extends Literal {
 
 	private function buildHtml(): string {
 		$renderer = new DefaultBreadCrumbRenderer( $this->title, $this->user, $this->messageLocalizer,
-			$this->specialPageFactory, $this->namespaceInfo, $this->breadcrumbFactory, $this->styleSanitizer );
+			$this->specialPageFactory, $this->namespaceInfo, $this->breadcrumbFactory, $this->styleSanitizer,
+			$this->hookContainer, $this->context );
 
 		return $renderer->getHtml();
 	}

@@ -12,6 +12,7 @@
 		]
 	},
 	"bs-discovery-name": "BlueSpice Discovery",
+	"bs-discovery-breadcrumb-client-error": "Der Navigationspfad konnte nicht geladen werden. Lade die Seite erneut, um es noch einmal zu versuchen.",
 	"bs-discovery-desc": "BlueSpice-Oberfläche",
 	"bs-discovery-skip-to-navbar-primary-text": "Zur Kopfleiste",
 	"bs-discovery-skip-to-sidebar-primary-text": "Zur Hauptnavigation",
