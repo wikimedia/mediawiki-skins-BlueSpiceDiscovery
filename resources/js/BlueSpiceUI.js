@@ -309,23 +309,43 @@
 			const saved = discovery_cookie.get( 'sb-pri-scroll' );
 			if ( saved !== null ) {
 				const scrollTo = parseInt( saved, 10 );
-				const tryRestore = () => {
-					if ( $sidebar[ 0 ].scrollHeight > scrollTo ) {
-						$sidebar.scrollTop( scrollTo );
-						return true;
-					}
-					return false;
-				};
-				if ( !tryRestore() ) {
-					const observer = new MutationObserver( () => {
-						if ( tryRestore() ) {
-							observer.disconnect();
-						}
-					} );
-					observer.observe( $sidebar[ 0 ], { childList: true, subtree: true } );
-					setTimeout( () => {
+				let finished = false;
+				let observer;
+				let restoreTimer;
+				const stopRestore = () => {
+					finished = true;
+					clearTimeout( restoreTimer );
+					if ( observer ) {
 						observer.disconnect();
+					}
+					$sidebar.off( '.discoveryScrollRestore' );
+				};
+				const tryRestore = () => {
+					if ( finished ) {
+						return;
+					}
+					if ( $sidebar.is( ':hover' ) || $sidebar[ 0 ].contains( d.activeElement ) ) {
+						stopRestore();
+						return;
+					}
+					if ( $sidebar[ 0 ].scrollHeight > scrollTo ) {
+						stopRestore();
+						$sidebar.scrollTop( scrollTo );
+					}
+				};
+				$sidebar.on(
+					'mouseenter.discoveryScrollRestore focusin.discoveryScrollRestore ' +
+					'pointerdown.discoveryScrollRestore wheel.discoveryScrollRestore ' +
+					'touchstart.discoveryScrollRestore keydown.discoveryScrollRestore scroll.discoveryScrollRestore',
+					stopRestore
+				);
+				tryRestore();
+				if ( !finished ) {
+					observer = new MutationObserver( tryRestore );
+					observer.observe( $sidebar[ 0 ], { childList: true, subtree: true } );
+					restoreTimer = setTimeout( () => {
 						tryRestore();
+						stopRestore();
 					}, 5000 );
 				}
 			}

@@ -20,6 +20,23 @@
 		"OOJSPlus": "readonly",
 		"StandardDialogs": "readonly"
 	},
+	"overrides": [
+		{
+			"files": [ "tests/node/*.cjs" ],
+			"extends": [ "wikimedia/server" ],
+			"parserOptions": {
+				"ecmaVersion": 2022
+			},
+			"settings": {
+				"node": {
+					"version": ">=24.0.0"
+				}
+			},
+			"rules": {
+				"camelcase": "off"
+			}
+		}
+	],
 	"rules": {
 		"camelcase": "off",
 		"es-x/no-array-prototype-includes": "off",
