@@ -2,7 +2,7 @@
 	"name": "BlueSpiceDiscovery",
 	"private": true,
 	"scripts": {
-		"test": "grunt test"
+		"test": "grunt test && node --test tests/node/*.test.cjs"
 	},
 	"devDependencies": {
 		"eslint-config-wikimedia": "0.32.6",
