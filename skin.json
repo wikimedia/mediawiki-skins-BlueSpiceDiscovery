@@ -682,6 +682,9 @@
 				"tooltip-ca-unwatch",
 				"addedwatchtext-short",
 				"removedwatchtext-short"
+			],
+			"dependencies": [
+				"mediawiki.jqueryMsg"
 			]
 		},
 		"skin.discovery.details-panel.scripts": {
