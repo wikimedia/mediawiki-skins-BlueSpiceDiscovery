@@ -11,6 +11,7 @@
 }
 
 h1#firstHeading {
+	font-family: var( --content-font-family );
 	font-size: var( --content-h1-font-size );
 	font-weight: var( --content-h1-font-weight );
 	color: var( --content-h1-fg );
