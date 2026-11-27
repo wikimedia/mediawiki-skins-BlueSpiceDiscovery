@@ -12,8 +12,10 @@ use MediaWiki\Registration\ExtensionRegistry;
 use MediaWiki\Revision\RevisionRecord;
 use MediaWiki\Revision\RevisionStore;
 use MediaWiki\Title\Title;
+use MediaWiki\User\User;
 use MWStake\MediaWiki\Component\CommonUserInterface\Component\Literal;
 use Wikimedia\ObjectFactory\ObjectFactory;
+use Wikimedia\Rdbms\IDBAccessObject;
 
 class LastEditInfo extends Literal {
 
@@ -173,7 +175,6 @@ class LastEditInfo extends Literal {
 	 * @return string
 	 */
 	private function buildLastEditorLink( $revision ): string {
-		$html = '';
 		$userPerformer = $this->requestContext->getUser();
 		$userIdentity = $revision->getUser( RevisionRecord::FOR_THIS_USER, $userPerformer );
 
@@ -182,7 +183,12 @@ class LastEditInfo extends Literal {
 			return '';
 		}
 
+		// Clear link cache so that we're sure to update to the latest editor
+		// of the page when building the last editor link.
+		$this->services->getLinkCache()->invalidateTitle( $revision->getPage() );
 		$user = $this->services->getUserFactory()->newFromId( $userIdentity->getId() );
+
+		$this->reloadLatestUserInfo( $user );
 		$username = $user->getName();
 
 		/* Main_page is created with user id 0 */
@@ -219,5 +225,17 @@ class LastEditInfo extends Literal {
 			[]
 		);
 		return $html;
+	}
+
+	/**
+	 * Clear shared and instance caches of the User object
+	 * and reload the latest user's data from the DB to
+	 * reflect changes to user data like "real name" if it
+	 * has changed in the meantime.
+	 */
+	private function reloadLatestUserInfo( User $user ): void {
+		$user->clearSharedCache();
+		$user->clearInstanceCache( 'id' );
+		$user->loadFromDatabase( IDBAccessObject::READ_LATEST );
 	}
 }
