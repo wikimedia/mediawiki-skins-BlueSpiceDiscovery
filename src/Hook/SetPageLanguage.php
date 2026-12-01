@@ -4,8 +4,8 @@ namespace BlueSpice\Discovery\Hook;
 
 use MediaWiki\Context\RequestContext;
 use MediaWiki\Languages\LanguageNameUtils;
+use MediaWiki\Specials\SpecialPageLanguage;
 use MediaWiki\Storage\Hook\PageSaveCompleteHook;
-use SpecialPageLanguage;
 
 class SetPageLanguage implements PageSaveCompleteHook {
 
