@@ -355,7 +355,7 @@
 		},
 		"setPageLanguage": {
 			"class": "\\BlueSpice\\Discovery\\Hook\\SetPageLanguage",
-			"services": [ "LanguageNameUtils" ]
+			"services": [ "LanguageNameUtils", "UserFactory" ]
 		},
 		"set-less-vars": {
 			"class": "\\BlueSpice\\Discovery\\HookHandler\\MWStakeCommonLessVars"
