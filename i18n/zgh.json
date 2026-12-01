@@ -4,7 +4,16 @@
 			"Daoudsfouli"
 		]
 	},
+	"bs-discovery-breadcrumb-nav-node-portal-page": "ⵜⴰⵙⵏⴰ ⵏ ⵓⵙⵏⵓⴱⴳ",
+	"bs-discovery-title-last-edit-info-date-only": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1",
+	"bs-discovery-title-last-edit-info": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1 ⵙ $2<br/>",
+	"bs-discovery-title-last-edit-info-timestamp-aria-label": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1",
+	"bs-discovery-title-action-edit-button-title": "ⵙⵏⴼⵍ ⵜⴰⵙⵏⴰ",
+	"bs-discovery-title-action-edit-button-aria-label": "ⵙⵏⴼⵍ ⵜⴰⵙⵏⴰ",
+	"bs-discovery-title-action-language-button-title": "ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ",
+	"bs-discovery-title-action-language-button-aria-label": "ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ",
 	"bs-discovery-sidebar-actions-heading": "ⵜⵉⴳⴰⵡⵉⵏ",
+	"bs-discovery-dialog-details-heading": "ⴰⴽⴽⵯ ⵜⵉⴳⴰⵡⵉⵏ",
 	"bs-discovery-dialog-details-action-cancel": "ⵙⵙⵔ",
 	"bs-discovery-sidebar-secondary-watch-link-aria-label": "ⵜⴰⵙⴰ ⵏ ⵓⵎⴰⵜⵔ",
 	"bs-discovery-breadcrumb-label-talk": "ⴰⵎⵙⴰⵡⴰⵍ",
@@ -27,14 +36,5 @@
 	"menueditor-ui-enhanced-sidebar-subpage-tree-label-edit": "ⵜⴰⵙⴽⵍⵓⵜ ⵏ ⵜⴷⵓⵙⵏⴰ",
 	"menueditor-ui-enhanced-sidebar-subpage-tree-label": "ⵜⴰⵙⴽⵍⵓⵜ ⵏ ⵜⴷⵓⵙⵏⴰ",
 	"bs-discovery-enhanced-mediawiki-sidebar-header-text": "ⴰⵙⵙⴰⵔⴰ",
-	"bs-discovery-sidebar-secondary-cnt-aria-label": "ⵉⵎⴰⵙⵙⵏ ⵏ ⵜⴰⵙⵏⴰ",
-	"bs-discovery-breadcrumb-nav-node-portal-page": "ⵜⴰⵙⵏⴰ ⵏ ⵓⵙⵏⵓⴱⴳ",
-	"bs-discovery-title-last-edit-info-date-only": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1",
-	"bs-discovery-title-last-edit-info": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1 ⵙ $2<br/>",
-	"bs-discovery-title-last-edit-info-timestamp-aria-label": "ⴰⵙⵏⴼⵍ ⴰⵎⴳⴳⴰⵔⵓ $1",
-	"bs-discovery-title-action-edit-button-title": "ⵙⵏⴼⵍ ⵜⴰⵙⵏⴰ",
-	"bs-discovery-title-action-edit-button-aria-label": "ⵙⵏⴼⵍ ⵜⴰⵙⵏⴰ",
-	"bs-discovery-title-action-language-button-title": "ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ",
-	"bs-discovery-title-action-language-button-aria-label": "ⵙⵜⵉ ⵜⵓⵜⵍⴰⵢⵜ",
-	"bs-discovery-dialog-details-heading": "ⴰⴽⴽⵯ ⵜⵉⴳⴰⵡⵉⵏ"
+	"bs-discovery-sidebar-secondary-cnt-aria-label": "ⵉⵎⴰⵙⵙⵏ ⵏ ⵜⴰⵙⵏⴰ"
 }
