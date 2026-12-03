@@ -1,4 +1,4 @@
-/* in bootstrap this css rule for the modal header is missing 
+/* in bootstrap this css rule for the modal header is missing
  * ERM41380
  */
 .modal-header {
@@ -11,4 +11,10 @@ label {
 
 .card > .list-group:last-child {
 	border-radius: unset;
+}
+
+@media (min-width: 1200px) {
+	legend {
+		font-size: 0.9375rem;
+	}
 }
