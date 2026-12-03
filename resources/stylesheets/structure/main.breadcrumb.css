@@ -144,6 +144,19 @@ ul.breadcrumb.breadcrumb-labels {
 	overflow-y: auto;
 }
 
+.breadcrumb-menu-toolbar {
+	position: sticky;
+	top: calc( -1 * var( --bs-dropdown-padding-y ) );
+	display: flex;
+	margin-top: calc( -1 * var( --bs-dropdown-padding-y ) );
+	padding: 0.5rem;
+	background-color: var( --bs-dropdown-bg );
+}
+
+.breadcrumb-menu-toolbar .btn {
+	margin-left: 0.25rem;
+}
+
 .breadcrumb-menu::-webkit-scrollbar {
 	width: 8px;
 	background-color: white;

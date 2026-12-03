@@ -83,6 +83,58 @@
 			makeLeafNonClickable();
 		};
 
+		const SORT_COOKIE = 'breadcrumb-subpages-sort';
+
+		const updateSortButton = ( $button, desc ) => {
+			$button
+				.attr( {
+					title: mw.msg( desc ?
+						'bs-discovery-breadcrumb-nav-subpages-sort-asc-title' :
+						'bs-discovery-breadcrumb-nav-subpages-sort-desc-title'
+					),
+					'aria-label': mw.msg( desc ?
+						'bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label' :
+						'bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label'
+					)
+				} )
+				.toggleClass( 'bi-sort-alpha-down-alt', desc )
+				.toggleClass( 'bi-sort-alpha-down', !desc );
+		};
+
+		const addSubpageToolbar = ( $list ) => {
+			const $filter = $( '<input>' )
+				.addClass( 'form-control form-control-sm' )
+				.attr( {
+					type: 'search',
+					placeholder: mw.msg( 'bs-discovery-breadcrumb-nav-subpages-filter-placeholder' ),
+					'aria-label': mw.msg( 'bs-discovery-breadcrumb-nav-subpages-filter-aria-label' )
+				} );
+			const $sort = $( '<button>' )
+				.addClass( 'btn btn-sm btn-outline-secondary bi' )
+				.attr( 'type', 'button' );
+
+			$filter.on( 'input', () => {
+				const query = $filter.val().trim().toLowerCase();
+				$list.children().each( ( i, item ) => {
+					item.hidden = !item.textContent.toLowerCase().includes( query );
+				} );
+			} );
+			let desc = discovery_cookie.get( SORT_COOKIE ) === 'desc';
+			$sort.on( 'click', () => {
+				desc = !desc;
+				discovery_cookie.set( SORT_COOKIE, desc ? 'desc' : 'asc' );
+				updateSortButton( $sort, desc );
+				$list.append( $list.children().get().reverse() );
+				$list.parent().scrollTop( 0 );
+			} );
+
+			updateSortButton( $sort, desc );
+			if ( desc ) {
+				$list.append( $list.children().get().reverse() );
+			}
+			$list.before( $( '<div>' ).addClass( 'breadcrumb-menu-toolbar' ).append( $filter, $sort ) );
+		};
+
 		const dropdownToggles = document.getElementsByClassName( 'breadcrumb-nav-subpages' );
 
 		Array.from( dropdownToggles ).forEach( ( toggle ) => {
@@ -115,6 +167,9 @@
 							const $dropdownItems = $dropdownMenu.find( 'a' );
 							for ( let x = 0; x < $dropdownItems.length; x++ ) {
 								$( $dropdownItems[ x ] ).addClass( 'dropdown-item' );
+							}
+							if ( response.children.length > 1 ) {
+								addSubpageToolbar( $dropdownMenu );
 							}
 						} );
 				} );

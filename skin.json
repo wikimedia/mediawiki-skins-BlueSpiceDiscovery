@@ -564,6 +564,12 @@
 			],
 			"messages": [
 				"bs-discovery-breadcrumb-label-action-edit",
+				"bs-discovery-breadcrumb-nav-subpages-filter-placeholder",
+				"bs-discovery-breadcrumb-nav-subpages-filter-aria-label",
+				"bs-discovery-breadcrumb-nav-subpages-sort-asc-title",
+				"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label",
+				"bs-discovery-breadcrumb-nav-subpages-sort-desc-title",
+				"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label",
 				"bs-discovery-navbar-full-screen-button-enable-title",
 				"bs-discovery-navbar-full-screen-button-enable-aria-label",
 				"bs-discovery-navbar-full-screen-button-disable-title",
