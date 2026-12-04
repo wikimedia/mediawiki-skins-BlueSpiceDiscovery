@@ -64,7 +64,7 @@ class SubpageDataGeneratorTest extends MediaWikiIntegrationTestCase {
 	/**
 	 * @return array
 	 */
-	protected function provideSubpageData(): array {
+	public static function provideSubpageData(): array {
 		return [
 			'Tree from root title' => [
 				// $expected
