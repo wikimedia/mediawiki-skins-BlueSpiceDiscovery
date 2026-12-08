@@ -28,5 +28,6 @@
 	"bs-discovery-sidebar-primary-aria-label": "نوار کناری اصلی",
 	"bs-discovery-sidebar-secondary-aria-label": "نوار کناری ثانویه",
 	"bs-discovery-dialog-detailssectionheading-namespaces": "فضاهای نام",
-	"bs-discovery-sidebar-secondary-share-link-title": "هم‌رسانی صفحه"
+	"bs-discovery-sidebar-secondary-share-link-title": "هم‌رسانی صفحه",
+	"bs-discovery-breadcrumb-nav-node-portal-page": "صفحهٔ اصلی"
 }
