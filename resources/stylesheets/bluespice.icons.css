@@ -87,3 +87,9 @@
 	content: '\f12f';
 	font-family: 'bootstrap-icons';
 }
+
+/* Icon export page */
+.bi-bs-export::before {
+	content: '\f63d';
+	font-family: 'bootstrap-icons';
+}
