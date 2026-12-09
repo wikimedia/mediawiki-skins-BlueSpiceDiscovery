@@ -30,7 +30,9 @@ bs.skin.enhancedSidebar.tree.node.InternalLink.prototype.getCustomFormFields = f
 			},
 			required: true,
 			label: mw.message( 'bs-discovery-enhanced-mediawiki-sidebar-field-page' ).text(),
-			help: mw.message( 'bs-discovery-enhanced-mediawiki-sidebar-field-page-help' ).text()
+			help: mw.message( 'bs-discovery-enhanced-mediawiki-sidebar-field-page-help' ).text(),
+			widget_$overlay: dialog.$overlay, // eslint-disable-line camelcase
+			widget_localInstanceOnly: true // eslint-disable-line camelcase
 		}
 	];
 };
