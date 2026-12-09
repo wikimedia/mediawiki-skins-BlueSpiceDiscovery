@@ -16,9 +16,12 @@
 		const SELF_LINK_ATTR = 'data-breadcrumb-self-link-converted';
 
 		const isEditMode = () => {
-			const queryParams = new URLSearchParams( window.location.search );
-			return queryParams.get( 'veaction' ) === 'edit' ||
-				d.body.classList.contains( 've-activated' );
+			const veAction = new URLSearchParams( window.location.search ).get( 'veaction' );
+			// Other VE targets (e.g. collab-edit) render their own label
+			if ( veAction ) {
+				return veAction === 'edit' || veAction === 'editsource';
+			}
+			return d.body.classList.contains( 've-activated' );
 		};
 
 		const getLeafNodeElement = () => {
