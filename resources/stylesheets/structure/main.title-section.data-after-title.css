@@ -5,7 +5,7 @@
 	justify-content: space-between;
 }
 
-#data-after-title a,
+#data-after-title a:not( [ class*='oo-ui-' ] ),
 #data-after-title a.dropdown-toggle {
 	color: var( --title-nav-fg );
 }
