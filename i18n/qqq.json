@@ -211,5 +211,11 @@
 	"bs-discovery-namespace-tree-create-btn-label": "Label for button to create a page",
 	"bs-discovery-namespace-tree-search-label": "Label for search input field",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "Label for config to enable caching for enhanced Mediawiki sidebar",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Help label for config to enable caching for enhanced Mediawiki sidebar"
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Help label for config to enable caching for enhanced Mediawiki sidebar",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Placeholder for the filter field in the breadcrumb subpage menu",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Aria-label attribute for the filter field in the breadcrumb subpage menu",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Title attribute for the sort button in the breadcrumb subpage menu while the list is sorted descending",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Aria-label attribute for the sort button in the breadcrumb subpage menu while the list is sorted descending",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Title attribute for the sort button in the breadcrumb subpage menu while the list is sorted ascending",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Aria-label attribute for the sort button in the breadcrumb subpage menu while the list is sorted ascending"
 }
