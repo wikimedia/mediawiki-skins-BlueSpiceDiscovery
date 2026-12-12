@@ -206,5 +206,11 @@
 	"bs-discovery-namespace-tree-create-btn-label": "Eine neue Seite erstellen",
 	"bs-discovery-namespace-tree-search-label": "Nach einer Seite suchen",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "Caching für \"Erweiterte Mediawiki Seitenleiste\" verwenden",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Das Caching verbessert die Performance der Seitenleiste. Bei aktiviertem Caching stehen keine Kontextvariablen zur Verfügung. Um Kontextvariablen zu verwenden, muss das Caching deaktiviert sein."
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Das Caching verbessert die Performance der Seitenleiste. Bei aktiviertem Caching stehen keine Kontextvariablen zur Verfügung. Um Kontextvariablen zu verwenden, muss das Caching deaktiviert sein.",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Unterseiten filtern",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Unterseiten nach Name filtern",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Aufsteigend sortieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Aufsteigend sortieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Absteigend sortieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Absteigend sortieren"
 }
