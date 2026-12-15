@@ -54,3 +54,7 @@ body.mediawiki .ve-init-sa-target-toolbar > .oo-ui-toolbar-bar > .oo-ui-toolbar-
 .ve-area-wrapper .ve-ui-toolbar .oo-ui-listToolGroup-tools .oo-ui-tool-link .oo-ui-tool-title {
 	padding-left: 0.5em;
 }
+
+.ve-active .hide-title #title-section > *:not( :empty ) {
+	margin-bottom: 0;
+}

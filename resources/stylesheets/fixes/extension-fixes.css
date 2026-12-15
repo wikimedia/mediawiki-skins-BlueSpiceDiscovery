@@ -37,6 +37,10 @@ body.hide-title.title-fixed .enhanced-history-toolbar {
 	top: var( --navbar-primary-height );
 }
 
+.hide-title .ext-edit-comments-header-layout.sticky {
+	top: calc( 8px + var( --navbar-primary-height ) );
+}
+
 #book-nav-pri-book-selector::after {
 	width: 16px;
 }
