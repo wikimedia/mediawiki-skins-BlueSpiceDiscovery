@@ -119,5 +119,11 @@
 	"bs-discovery-namespace-tree-create-btn-label": "Eng nei Säit uleeën",
 	"bs-discovery-namespace-tree-search-label": "No enger Säit sichen",
 	"bs-discovery-footerlinks-imprint-link-desc": "Impressum",
-	"bs-toc-hide-button-aria-label": "Inhaltsverzeechnes verstoppen"
+	"bs-toc-hide-button-aria-label": "Inhaltsverzeechnes verstoppen",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Ënnersäite filteren",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Ënnersäiten no Numm filteren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Opsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Opsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Ofsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Ofsteigend sortéieren"
 }

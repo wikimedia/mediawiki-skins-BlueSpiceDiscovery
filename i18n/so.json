@@ -199,5 +199,11 @@
 	"bs-discovery-breadcrumb-nav-root-node-title": "Muuji dhammaan bogagga ku jira meel magaca $1",
 	"bs-discovery-personalurl-blog-text": "Balooga",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "U isticmaal kaydinta \"Enhanced Mediawiki sidebar\"",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Kaydintu waxay hagaajisaa waxqabadka dhinaca. Doorsoomayaasha macnaha guud lama heli karo marka kaydintu shaqaynayso. Demi kaydinta si aad u isticmaasho doorsoomayaasha macnaha guud."
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Kaydintu waxay hagaajisaa waxqabadka dhinaca. Doorsoomayaasha macnaha guud lama heli karo marka kaydintu shaqaynayso. Demi kaydinta si aad u isticmaasho doorsoomayaasha macnaha guud.",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Shaandhee bogagga hoose",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Ku shaandhee bogagga hoose magac ahaan",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "U kala sooc si kor u kac ah",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "U kala hormari si kor u kac ah",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "U kala hormari si hoos u dhac ah",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "U kala sooc si hoos u dhac ah"
 }

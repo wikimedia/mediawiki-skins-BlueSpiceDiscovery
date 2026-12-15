@@ -211,5 +211,11 @@
 	"bs-discovery-namespace-tree-create-btn-label": "Crear unha páxina nova",
 	"bs-discovery-namespace-tree-search-label": "Procurar unha páxina",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "Usar a caché para a «Barra lateral de MediaWiki mellorada»",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "O almacenamento na caché mellora o rendemento da barra lateral. As variables de contexto non están dispoñibles cando o almacenamento na caché está activado. Desactiva o almacenamento na caché para usar as variables de contexto."
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "O almacenamento na caché mellora o rendemento da barra lateral. As variables de contexto non están dispoñibles cando o almacenamento na caché está activado. Desactiva o almacenamento na caché para usar as variables de contexto.",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Filtrar as subpáxinas",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Filtrar as subpáxinas por nome",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Orde ascendente",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Orde ascendente",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Orde descendente",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Orde descendente"
 }
