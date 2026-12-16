@@ -39,6 +39,12 @@
 	"bs-discovery-breadcrumb-nav-node-aria-label": "$1 opmaachen",
 	"bs-discovery-breadcrumb-nav-node-split-button-title": "Méi Ënnersäiten",
 	"bs-discovery-breadcrumb-nav-node-split-button-aria-label": "Méi Ënnersäiten",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Ënnersäite filteren",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Ënnersäiten no Numm filteren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Opsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Opsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Ofsteigend sortéieren",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Ofsteigend sortéieren",
 	"bs-discovery-breadcrumb-nav-node-portal-page": "Haaptsäit",
 	"bs-discovery-title-last-edit-info-date-only": "Fir d'lescht geännert $1",
 	"bs-discovery-title-last-edit-info": "Lescht Ännerung den $1  <br /> vum $2",
@@ -116,11 +122,5 @@
 	"bs-discovery-namespace-tree-pnl-header-text": "Säiten",
 	"bs-discovery-namespace-tree-search-btn-label": "Sich weisen",
 	"bs-discovery-namespace-tree-create-btn-label": "Eng nei Säit uleeën",
-	"bs-discovery-namespace-tree-search-label": "No enger Säit sichen",
-	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "Ënnersäite filteren",
-	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "Ënnersäiten no Numm filteren",
-	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Opsteigend sortéieren",
-	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Opsteigend sortéieren",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Ofsteigend sortéieren",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Ofsteigend sortéieren"
+	"bs-discovery-namespace-tree-search-label": "No enger Säit sichen"
 }
