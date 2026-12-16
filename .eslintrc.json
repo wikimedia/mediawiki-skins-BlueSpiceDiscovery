@@ -22,8 +22,12 @@
 	},
 	"overrides": [
 		{
-			"files": [ "tests/node/*.cjs" ],
-			"extends": [ "wikimedia/server" ],
+			"files": [
+				"tests/node/*.cjs"
+			],
+			"extends": [
+				"wikimedia/server"
+			],
 			"parserOptions": {
 				"ecmaVersion": 2022
 			},
