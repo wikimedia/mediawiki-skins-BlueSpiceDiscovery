@@ -208,5 +208,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Sort ascending",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Sort ascending",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Sort descending",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Sort descending"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Sort descending",
+	"bs-discovery-breadcrumb-client-error": "Breadcrumbs could not be loaded. Reload the page to try again."
 }

@@ -214,5 +214,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Title attribute for the sort button in the breadcrumb subpage menu while the list is sorted descending",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Aria-label attribute for the sort button in the breadcrumb subpage menu while the list is sorted descending",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Title attribute for the sort button in the breadcrumb subpage menu while the list is sorted ascending",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Aria-label attribute for the sort button in the breadcrumb subpage menu while the list is sorted ascending"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Aria-label attribute for the sort button in the breadcrumb subpage menu while the list is sorted ascending",
+	"bs-discovery-breadcrumb-client-error": "Error shown when a breadcrumb provider's client module fails to load or initialize."
 }

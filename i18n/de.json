@@ -212,5 +212,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Aufsteigend sortieren",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Aufsteigend sortieren",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Absteigend sortieren",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Absteigend sortieren"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Absteigend sortieren",
+	"bs-discovery-breadcrumb-client-error": "Der Navigationspfad konnte nicht geladen werden. Lade die Seite erneut, um es noch einmal zu versuchen."
 }
