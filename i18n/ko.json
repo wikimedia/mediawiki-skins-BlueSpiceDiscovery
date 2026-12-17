@@ -211,5 +211,7 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "오름차순 정렬",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "오름차순 정렬",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "내림차순 정렬",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "내림차순 정렬"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "내림차순 정렬",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "하위 문서를 필터링",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "하위 문서를 이름으로 필터링"
 }
