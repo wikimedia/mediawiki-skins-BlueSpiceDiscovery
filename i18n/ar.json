@@ -219,5 +219,11 @@
 	"bs-discovery-namespace-tree-create-btn-label": "أنشئ صفحة جديدة",
 	"bs-discovery-namespace-tree-search-label": "ابحث عن صفحة",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "استخدم التخزين المؤقت لـ \"الشريط الجانبي المحسن لـ Mediawiki\"",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "يُحسّن التخزين المؤقت أداء الشريط الجانبي. لا تتوفر متغيرات السياق عند تفعيل التخزين المؤقت. عطّل التخزين المؤقت لاستخدام متغيرات السياق."
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "يُحسّن التخزين المؤقت أداء الشريط الجانبي. لا تتوفر متغيرات السياق عند تفعيل التخزين المؤقت. عطّل التخزين المؤقت لاستخدام متغيرات السياق.",
+	"bs-discovery-breadcrumb-nav-subpages-filter-placeholder": "تصفية الصفحات الفرعية",
+	"bs-discovery-breadcrumb-nav-subpages-filter-aria-label": "تصفية الصفحات الفرعية حسب الاسم",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "فرز تصاعدي",
+	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "فرز تصاعدي",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "فرز تنازلي",
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "فرز تنازلي"
 }
