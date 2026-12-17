@@ -17,6 +17,7 @@
 			"沈澄心"
 		]
 	},
+	"bs-discovery-breadcrumb-client-error": "无法加载面包屑。请重新加载页面以重试。",
 	"bs-discovery-desc": "BlueSpice皮肤",
 	"bs-discovery-skip-to-navbar-primary-text": "跳到顶栏",
 	"bs-discovery-skip-to-sidebar-primary-text": "跳到主导航",
