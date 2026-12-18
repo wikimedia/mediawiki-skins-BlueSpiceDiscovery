@@ -5,6 +5,7 @@
 		]
 	},
 	"bs-discovery-name": "BlueSpice Discovery",
+	"bs-discovery-breadcrumb-client-error": "Non se puideron cargar as rutas de navegación. Recarga a páxina para intentalo de novo.",
 	"bs-discovery-desc": "Aparencia BlueSpice",
 	"bs-discovery-skip-to-navbar-primary-text": "Saltar á barra da cabeceira",
 	"bs-discovery-skip-to-sidebar-primary-text": "Saltar á navegación principal",
