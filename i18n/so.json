@@ -205,5 +205,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "U kala sooc si kor u kac ah",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "U kala hormari si kor u kac ah",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "U kala hormari si hoos u dhac ah",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "U kala sooc si hoos u dhac ah"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "U kala sooc si hoos u dhac ah",
+	"bs-discovery-breadcrumb-client-error": "Jidka hagidda bogga lama soo rari karin. Dib u soo rar bogga si aad mar kale isugu daydo."
 }

@@ -229,5 +229,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "升序排列",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "升序排列",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "降序排列",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "降序排列"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "降序排列",
+	"bs-discovery-breadcrumb-client-error": "无法加载面包屑。请重新加载页面以重试。"
 }
