@@ -218,5 +218,6 @@
 	"bs-discovery-namespace-tree-create-btn-label": "创建新页面",
 	"bs-discovery-namespace-tree-search-label": "搜索页面",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "为“增强型Mediawiki侧边栏”启用缓存",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "缓存可提升侧边栏性能。启用缓存后，上下文变量将不可用。要使用上下文变量，请禁用缓存。"
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "缓存可提升侧边栏性能。启用缓存后，上下文变量将不可用。要使用上下文变量，请禁用缓存。",
+	"bs-discovery-breadcrumb-client-error": "无法加载面包屑。请重新加载页面以重试。"
 }
