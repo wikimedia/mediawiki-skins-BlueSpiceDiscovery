@@ -217,5 +217,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "Orde ascendente",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "Orde ascendente",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "Orde descendente",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Orde descendente"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "Orde descendente",
+	"bs-discovery-breadcrumb-client-error": "Non se puideron cargar as rutas de navegación. Recarga a páxina para intentalo de novo."
 }
