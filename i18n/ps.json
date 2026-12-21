@@ -6,6 +6,7 @@
 		]
 	},
 	"bs-discovery-name": "بلوسپيس موندنه",
+	"bs-discovery-breadcrumb-client-error": "لارښود پته نشي بارېدای. مهرباني وکړئ د بياځلي بارولو هڅه وکړئ.",
 	"bs-discovery-desc": "بلوسپايس پوښۍ",
 	"bs-discovery-skip-to-navbar-primary-text": "سرليک پټې ته ټوپ‌وهل",
 	"bs-discovery-skip-to-sidebar-primary-text": "ار چلند ته ورتلل",
