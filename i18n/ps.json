@@ -220,5 +220,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "مخپورته اوډل",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "مخپورته اوډل",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "مخکښته اوډل",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "مخکښته اوډل"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "مخکښته اوډل",
+	"bs-discovery-breadcrumb-client-error": "لارښود پته نشي بارېدای. مهرباني وکړئ د بياځلي بارولو هڅه وکړئ."
 }
