@@ -10,6 +10,7 @@
 			"Ykhwong"
 		]
 	},
+	"bs-discovery-breadcrumb-client-error": "사이트 경로를 불러올 수 없습니다. 페이지를 새로고침하여 다시 시도하세요.",
 	"bs-discovery-desc": "블루스파이스 스킨",
 	"bs-discovery-skip-to-navbar-primary-text": "헤더 표시줄로 건너뛰기",
 	"bs-discovery-skip-to-sidebar-primary-text": "주 둘러보기로 건너뛰기",
