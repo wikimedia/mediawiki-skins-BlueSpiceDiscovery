@@ -4,6 +4,7 @@
 			"AhmedG612"
 		]
 	},
+	"bs-discovery-breadcrumb-client-error": "Jidka hagidda bogga lama soo rari karin. Dib u soo rar bogga si aad mar kale isugu daydo.",
 	"bs-discovery-desc": "Muuqaalka BlueSpice",
 	"bs-discovery-skip-to-navbar-primary-text": "U gudub baarka madaxa",
 	"bs-discovery-skip-to-sidebar-primary-text": "U gudub hagidda ugu weyn",
@@ -205,6 +206,5 @@
 	"bs-discovery-namespace-tree-create-btn-label": "Samee bog cusub",
 	"bs-discovery-namespace-tree-search-label": "Raadi bog",
 	"bs-discovery-config-enable-caching-enhanced-sidebar-label": "U isticmaal kaydinta \"Enhanced MediaWiki sidebar\"",
-	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Kaydintu waxay hagaajisaa waxqabadka dhinaca. Doorsoomayaasha macnaha guud lama heli karo marka kaydintu shaqaynayso. Demi kaydinta si aad u isticmaasho doorsoomayaasha macnaha guud.",
-	"bs-discovery-breadcrumb-client-error": "Jidka hagidda bogga lama soo rari karin. Dib u soo rar bogga si aad mar kale isugu daydo."
+	"bs-discovery-config-enable-caching-enhanced-sidebar-help": "Kaydintu waxay hagaajisaa waxqabadka dhinaca. Doorsoomayaasha macnaha guud lama heli karo marka kaydintu shaqaynayso. Demi kaydinta si aad u isticmaasho doorsoomayaasha macnaha guud."
 }
