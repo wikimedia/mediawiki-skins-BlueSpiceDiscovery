@@ -211,5 +211,6 @@
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-title": "오름차순 정렬",
 	"bs-discovery-breadcrumb-nav-subpages-sort-asc-aria-label": "오름차순 정렬",
 	"bs-discovery-breadcrumb-nav-subpages-sort-desc-title": "내림차순 정렬",
-	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "내림차순 정렬"
+	"bs-discovery-breadcrumb-nav-subpages-sort-desc-aria-label": "내림차순 정렬",
+	"bs-discovery-breadcrumb-client-error": "사이트 경로를 불러올 수 없습니다. 페이지를 새로고침하여 다시 시도하세요."
 }
